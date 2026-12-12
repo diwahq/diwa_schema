@@ -14,8 +14,6 @@ defmodule DiwaSchema.Enterprise.Organization do
     field(:tier, :string, default: "free")
     field(:settings, :map, default: %{})
 
-    has_many(:contexts, DiwaSchema.Core.Context)
-
     timestamps()
   end
 

@@ -26,7 +26,7 @@ defmodule DiwaSchema.Team.IngestJob do
     field(:stats, :map, default: %{})
     field(:metadata, :map, default: %{})
 
-    belongs_to(:context, DiwaSchema.Core.Context)
+    field(:context_id, :binary_id)
 
     timestamps()
   end

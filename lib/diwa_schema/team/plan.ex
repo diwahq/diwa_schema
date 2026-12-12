@@ -13,7 +13,7 @@ defmodule DiwaSchema.Team.Plan do
     field(:completion_pct, :integer, default: 0)
     field(:notes, :string)
 
-    belongs_to(:context, DiwaSchema.Core.Context)
+    field(:context_id, :binary_id)
 
     timestamps()
   end
