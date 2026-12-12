@@ -14,7 +14,9 @@ defmodule DiwaSchema.Enterprise.ApiKeyTest do
         }
 
         changeset = ApiKey.changeset(%ApiKey{}, attrs)
-        assert changeset.valid?, "Expected role '#{role}' to be valid, but got: #{inspect(changeset.errors)}"
+
+        assert changeset.valid?,
+               "Expected role '#{role}' to be valid, but got: #{inspect(changeset.errors)}"
       end
     end
 

@@ -23,7 +23,7 @@ defmodule DiwaSchema.Team.Task do
     field(:priority, :string, default: "Medium")
     field(:status, :string, default: "pending")
 
-    belongs_to(:context, DiwaSchema.Core.Context)
+    field(:context_id, :binary_id)
 
     timestamps()
   end

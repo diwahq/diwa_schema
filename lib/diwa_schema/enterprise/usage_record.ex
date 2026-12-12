@@ -16,7 +16,7 @@ defmodule DiwaSchema.Enterprise.UsageRecord do
     field :cost_estimate, :decimal
     field :duration_ms, :integer
 
-    belongs_to :context, DiwaSchema.Core.Context
+    field :context_id, :binary_id
 
     timestamps()
   end

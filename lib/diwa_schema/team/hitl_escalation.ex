@@ -16,9 +16,9 @@ defmodule DiwaSchema.Team.HitlEscalation do
     field :score, :float
     field :organization_id, :binary_id
 
-    belongs_to :context, DiwaSchema.Core.Context
-    belongs_to :memory_a, DiwaSchema.Core.Memory
-    belongs_to :memory_b, DiwaSchema.Core.Memory
+    field :context_id, :binary_id
+    field :memory_a_id, :binary_id
+    field :memory_b_id, :binary_id
 
     timestamps()
   end

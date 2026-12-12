@@ -12,19 +12,13 @@ env:
 jobs:
   test:
     name: Test (Elixir ${{matrix.elixir}} / OTP ${{matrix.otp}})
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     
     strategy:
+      fail-fast: false
       matrix:
-        elixir: ['1.15', '1.16', '1.17']
-        otp: ['25', '26', '27']
-        exclude:
-          # Elixir 1.15 doesn't support OTP 27
-          - elixir: '1.15'
-            otp: '27'
-          # Elixir 1.17 requires OTP 25+
-          - elixir: '1.17'
-            otp: '24'
+        elixir: ['1.17', '1.18']
+        otp: ['26', '27']
     
     services:
       postgres:

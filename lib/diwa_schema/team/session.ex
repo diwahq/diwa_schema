@@ -24,7 +24,7 @@ defmodule DiwaSchema.Team.Session do
     field(:summary, :string)
     field(:metadata, :map, default: %{})
 
-    belongs_to(:context, DiwaSchema.Core.Context)
+    field(:context_id, :binary_id)
 
     timestamps()
   end
